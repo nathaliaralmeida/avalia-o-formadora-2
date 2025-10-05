@@ -1,0 +1,7 @@
+{
+  "name": "ionic7-nathalia",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
